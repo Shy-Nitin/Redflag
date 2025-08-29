@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Fraud Detection System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛡️ Real-Time Fraud Detection System</h1>
+            <p>AI-Powered Transaction Monitoring with Explainable Intelligence</p>
+        </div>
+
+        <div class="dashboard">
+            <div class="main-panel">
+                <div class="controls">
+                    <div class="status-indicator">
+                        <div class="status-dot"></div>
+                        <span>System Active - Monitoring Transactions</span>
+                    </div>
+                    <button class="btn" id="toggleBtn" onclick="toggleMonitoring()">Stop Monitoring</button>
+                </div>
+                <div class="transaction-feed" id="transactionFeed">
+                    <div style="text-align: center; color: #7f8c8d; margin-top: 50px;">
+                        <h3>🔍 Monitoring live transactions...</h3>
+                        <p>Fraudulent activities will be highlighted in red with detailed explanations</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="side-panel">
+                <div class="card">
+                    <h3>📊 Real-Time Analytics</h3>
+                    <div class="stats">
+                        <div class="stat-card">
+                            <div class="stat-number" id="totalTransactions">0</div>
+                            <div>Total</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" id="fraudCount">0</div>
+                            <div>Fraud</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" id="fraudRate">0%</div>
+                            <div>Fraud Rate</div>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="fraudChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>🚨 Community Alerts</h3>
+                    <div id="communityAlerts">
+                        <div class="alert-item">
+                            <div class="alert-header">
+                                <span class="alert-icon">⚠️</span>
+                                <strong>Network Alert</strong>
+                            </div>
+                            <p>5 similar fraud attempts detected across Mumbai & Delhi in the last hour</p>
+                        </div>
+                        <div class="alert-item">
+                            <div class="alert-header">
+                                <span class="alert-icon">🔒</span>
+                                <strong>Security Notice</strong>
+                            </div>
+                            <p>Unusual merchant activity reported by community members in Bangalore region</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
